@@ -1,0 +1,53 @@
+# Draft Grotesk
+
+Draft Grotesk is a sans serif typeface for apps, websites and headlines.
+
+This is my personal try at making fonts, and this is the first one I'm confident enough to use in my own work.
+
+Draft Grotesk started with [Inter](https://rsms.me/inter) by [Rasmus Andersson](https://rsms.me) as its structural foundation, though the letterforms, proportions, and details have been heavily modified to create a distinct visual identity.
+
+![Draft Grotesk](misc/readme/intro.png)
+![Glyphs](misc/readme/characters.png)
+
+## Download
+
+Get Draft Grotesk from the [releases](https://github.com/eligibilityy/draft-grotesk/releases/latest) page.
+
+| Folder    | Content                                                                      |
+| --------- | ---------------------------------------------------------------------------- |
+| `desktop` | The fonts to install, as one variable font or a separate file for each style |
+| `web`     | The same fonts as WOFF2, with a CSS file                                     |
+
+## Design
+
+Draft Grotesk is currently available in 4 different weights.
+
+![Regular, Medium, SemiBold and Bold](misc/readme/weights.png)
+
+## Features
+
+![Each feature turned off, then on](misc/readme/features.png)
+
+| Feature | What it does                                                                                                                      |
+| ------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `ss01`  | Rounded punctuation                                                                                                               |
+| `ss02`  | Alternative y                                                                                                                     |
+| `ss03`  | Disambiguation: Adds serifs to `I` and a tail to `l`, so they don't look alike                                                    |
+| `ss04`  | Alternative 6 and 9                                                                                                               |
+| `tnum`  | Tabular numbers                                                                                                                   |
+| `case`  | Raises punctuation to the middle of the capitals                                                                                  |
+| `calt`  | On by default. Raises marks between capitals and between digits, as in A-B and 10:45. Turns `3x4` into 3×4 and `->` into an arrow |
+
+## Web
+
+```css
+@font-face {
+  font-family: "Draft Grotesk";
+  src: url("DraftGrotesk-Variable.woff2") format("woff2");
+  font-weight: 400 700;
+}
+```
+
+## License
+
+[Draft Grotesk is free and open source under the SIL Open Font License 1.1.](LICENSE.txt)
