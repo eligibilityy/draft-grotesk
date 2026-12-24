@@ -20,9 +20,9 @@ Get Draft Grotesk from the [releases](https://github.com/eligibilityy/draft-grot
 
 ## Design
 
-Draft Grotesk is currently available in 4 different weights.
+Draft Grotesk is currently available in 7 different weights.
 
-![Regular, Medium, SemiBold and Bold](misc/readme/weights.png)
+![Light, Regular, Medium, SemiBold, Bold, ExtraBold and Black](misc/readme/weights.png)
 
 ## Features
 
@@ -36,6 +36,9 @@ Draft Grotesk is currently available in 4 different weights.
 | `ss04`  | Alternative 6 and 9                                                                                                               |
 | `tnum`  | Tabular numbers                                                                                                                   |
 | `case`  | Raises punctuation to the middle of the capitals                                                                                  |
+| `frac`  | Fractions, as in 1/2 and 3/4                                                                                                      |
+| `sups`  | Superscript numbers                                                                                                               |
+| `subs`  | Subscript numbers                                                                                                                 |
 | `calt`  | On by default. Raises marks between capitals and between digits, as in A-B and 10:45. Turns `3x4` into 3×4 and `->` into an arrow |
 
 ## Web
@@ -44,7 +47,7 @@ Draft Grotesk is currently available in 4 different weights.
 @font-face {
   font-family: "Draft Grotesk";
   src: url("DraftGrotesk-Variable.woff2") format("woff2");
-  font-weight: 400 700;
+  font-weight: 300 900;
 }
 ```
 

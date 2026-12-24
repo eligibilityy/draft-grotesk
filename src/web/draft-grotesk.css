@@ -1,9 +1,9 @@
 /* Draft Grotesk, modified from Inter 4.1. SIL Open Font License 1.1, https://openfontlicense.org
-   One file covers weights 400-700. Browsers switch to the headline drawing at large sizes by themselves. */
+   One file covers weights 300-900. Browsers switch to the headline drawing at large sizes by themselves. */
 @font-face {
   font-family: "Draft Grotesk";
   src: url("./DraftGrotesk-Variable.woff2") format("woff2");
-  font-weight: 400 700;
+  font-weight: 300 900;
   font-style: normal;
   font-display: swap;
 }
