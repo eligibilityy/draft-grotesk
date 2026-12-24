@@ -15,12 +15,12 @@ Get Draft Grotesk from the [releases](https://github.com/eligibilityy/draft-grot
 
 | Folder    | Content                                                                      |
 | --------- | ---------------------------------------------------------------------------- |
-| `desktop` | The fonts to install, as one variable font or a separate file for each style |
+| `desktop` | The fonts to install, as variable fonts or a separate file for each style    |
 | `web`     | The same fonts as WOFF2, with a CSS file                                     |
 
 ## Design
 
-Draft Grotesk is currently available in 7 different weights.
+Draft Grotesk is currently available in 7 different weights, each with an italic.
 
 ![Light, Regular, Medium, SemiBold, Bold, ExtraBold and Black](misc/readme/weights.png)
 
@@ -35,6 +35,9 @@ Draft Grotesk is currently available in 7 different weights.
 | `ss03`  | Disambiguation: Adds serifs to `I` and a tail to `l`, so they don't look alike                                                    |
 | `ss04`  | Alternative 6 and 9                                                                                                               |
 | `tnum`  | Tabular numbers                                                                                                                   |
+| `zero`  | Slashed zero                                                                                                                      |
+| `ss05`  | Circled numbers and arrows, as in ① and ②                                                                                         |
+| `ss06`  | Solid circled numbers and arrows, as in ❶ and ❷                                                                                   |
 | `case`  | Raises punctuation to the middle of the capitals                                                                                  |
 | `frac`  | Fractions, as in 1/2 and 3/4                                                                                                      |
 | `sups`  | Superscript numbers                                                                                                               |
@@ -48,6 +51,13 @@ Draft Grotesk is currently available in 7 different weights.
   font-family: "Draft Grotesk";
   src: url("DraftGrotesk-Variable.woff2") format("woff2");
   font-weight: 300 900;
+}
+
+@font-face {
+  font-family: "Draft Grotesk";
+  src: url("DraftGrotesk-Italic-Variable.woff2") format("woff2");
+  font-weight: 300 900;
+  font-style: italic;
 }
 ```
 
