@@ -38,11 +38,19 @@ Draft Grotesk is currently available in 7 different weights, each with an italic
 | `zero`  | Slashed zero                                                                                                                      |
 | `ss05`  | Circled numbers and arrows, as in ① and ②                                                                                         |
 | `ss06`  | Solid circled numbers and arrows, as in ❶ and ❷                                                                                   |
+| `ss07`  | Slanted R                                                                                                                         |
+| `ss08`  | Stroke accents: Turns the hooks of letters like `ç`, `ş`, `ą` and `ę` into short slanted strokes                                  |
+| `smcp`  | Turns lowercase letters into small capitals                                                                                       |
+| `c2sc`  | Turns capitals, numbers, `&`, `!` and `?` into small capitals                                                                     |
 | `case`  | Raises punctuation to the middle of the capitals                                                                                  |
 | `frac`  | Fractions, as in 1/2 and 3/4                                                                                                      |
 | `sups`  | Superscript numbers                                                                                                               |
 | `subs`  | Subscript numbers                                                                                                                 |
 | `calt`  | On by default. Raises marks between capitals and between digits, as in A-B and 10:45. Turns `3x4` into 3×4 and `->` into an arrow |
+
+## Languages
+
+Draft Grotesk supports Latin languages including Vietnamese, and Cyrillic. Bulgarian, Serbian and Macedonian text gets its own letter shapes when the language is set, as in `lang="bg"`.
 
 ## Web
 
